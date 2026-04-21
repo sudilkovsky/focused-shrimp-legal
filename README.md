@@ -1,5 +1,5 @@
 # FocusedShrimp — legal & support pages
 
-Public-facing documents for the [FocusedShrimp](https://github.com/sudilkovsky/focused-shrimp) macOS app.
+Public-facing documents for the FocusedShrimp macOS app.
 
 - **[Privacy Policy](./PRIVACY.md)**

@@ -64,6 +64,3 @@ evolves.
 If you have questions about your privacy while using FocusedShrimp,
 open an issue at
 [github.com/sudilkovsky/focused-shrimp-legal](https://github.com/sudilkovsky/focused-shrimp-legal/issues).
-
-The app source is open at
-[github.com/sudilkovsky/focused-shrimp](https://github.com/sudilkovsky/focused-shrimp).
